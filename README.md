@@ -1,45 +1,38 @@
-<img src="assets/banner.png" alt="AAA Digital, the studio behind Zimju" width="100%">
-
 # AAA Digital
 
-**The studio behind Zimju: premium games that run instantly in the browser.**
+**Web development · Ecommerce · CRM integration**
 
-[zimju.com](https://zimju.com) · USA | Canada | UAE (Dubai) | Pakistan
+We build websites, online stores and software for the teams that handle enquiries and orders. We're based in Lahore, Pakistan, and work with businesses in Pakistan, Dubai, Canada and the US.
 
----
+[Explore AAA Digital](https://aaadigitalsolution.com/) · [View our work](https://aaadigitalsolution.com/projects/) · [Lahore studio](https://aaadigitalsolution.com/lahore-office/)
 
-### About Zimju
+## Try two studio examples
 
-Zimju is AAA Digital's games platform. Every title opens instantly in the browser,
-with no download and no sign-up. Each game is designed, developed, tested and
-maintained in-house by the AAA Digital team.
+These interactive examples use fictional data. You can change the inputs and see what happens without placing an order or booking a viewing.
 
-### Games
+### Who follows up when the assigned adviser is away?
 
-| Game | What it is | Status |
-|---|---|---|
-| [Penalty Alley](https://zimju.com/games/penalty-alley/) | Quick-fire penalty shoot-out | Available now |
-| Sixer Nights | 3D cricket under the lights | Coming soon |
-| Carrom Hall | The classic board game | Coming soon |
-| Oops Rooms | Puzzle rooms full of traps | Coming soon |
-| Salt Flat Drift | Drift racing on open salt flats | Coming soon |
-| Rang Club | The trick-taking card game, now in 3D | Coming soon |
-| Cliff Stunts | 3D stunt driving on cliff-top tracks | Coming soon |
+A buyer asks to see apartment A17 on Saturday at 11 am. Mark the adviser unavailable and see who takes over. The property and requested time stay together, and a person still needs to confirm the visit.
 
-### Our standards
+[Try the CRM routing example →](https://aaadigitalsolution.com/services/crm-customization/)
 
-- **Built for every screen.** Designed for phones, tablets and laptops alike.
-- **Instant access.** Every game runs in the browser, with nothing to install.
-- **Fair play.** No loot boxes and no real-money purchases.
-- **Quality first.** Every release is played and reviewed before it goes live.
+### Can a shopper still get a gift before Friday?
 
-### Contact
+Change the order time or mark the 50 ml bottle sold out. Check which delivery and pickup options still work for that item.
 
-| | |
-|---|---|
-| Email | [info@aaadigitalsolution.com](mailto:info@aaadigitalsolution.com) |
-| Phone (Pakistan) | [+92 300 0431046](tel:+923000431046) |
-| Headquarters | UM55, Zainab Tower, Model Town Link Road, opposite Amanah Mall, Lahore 54000, Pakistan |
-| Studio | Richmond Hill, Ontario, Canada |
-| Serving | USA · Canada · UAE (Dubai) · Pakistan |
-| Games | [zimju.com](https://zimju.com) |
+[Try the ecommerce checkout example →](https://aaadigitalsolution.com/industries/ecommerce/)
+
+## What we build
+
+| Project | What we check |
+| --- | --- |
+| Websites and landing pages | Can a visitor find the right service and send a complete enquiry on a phone? |
+| Online stores | Do the selected size, stock and delivery options agree from the product page through checkout? |
+| CRM integrations and workflow automation | Who owns the next action if a request arrives twice or the usual recipient is away? |
+| Internal dashboards | Can each team see the work it owns and tell what still needs attention? |
+
+## Discuss a project
+
+Tell us where your customer or team gets stuck, what should happen next and which tools you already use.
+
+[Visit AAA Digital](https://aaadigitalsolution.com/) · [info@aaadigitalsolution.com](mailto:info@aaadigitalsolution.com)
