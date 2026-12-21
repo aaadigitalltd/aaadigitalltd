@@ -1,8 +1,8 @@
-# AAA Digital
+<img src="assets/aaa-digital-services.png" alt="AAA Digital • Websites, ecommerce and CRM integration" width="100%">
 
-**Web development · Ecommerce · CRM integration**
+# Web development and CRM integration
 
-We build websites, online stores and software for the teams that handle enquiries and orders. We're based in Lahore, Pakistan, and work with businesses in Pakistan, Dubai, Canada and the US.
+AAA Digital builds websites, online stores and software for the teams that handle enquiries and orders. Our team works remotely with businesses worldwide from Lahore, Pakistan.
 
 [Explore AAA Digital](https://aaadigitalsolution.com/) · [View our work](https://aaadigitalsolution.com/projects/) · [Lahore studio](https://aaadigitalsolution.com/lahore-office/)
 
